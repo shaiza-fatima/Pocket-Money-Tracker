@@ -12,5 +12,4 @@ A pastel dashboard website built with HTML, CSS and JavaScript. Add income and e
 ## Run
 Double-click `index.html` to open it in your browser.
 
-## Live website
-https://shaiza-fatima.github.io/cs181l-task3-project/
+

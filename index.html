@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pocket Money Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Pocket Money Tracker</h1>
+    <p>Keep track of what comes in and what goes out.</p>
+  </header>
+
+  <section class="cards">
+    <div class="card income"><h3>Income</h3><p id="incomeTotal">Rs 0</p></div>
+    <div class="card expense"><h3>Expenses</h3><p id="expenseTotal">Rs 0</p></div>
+    <div class="card balance"><h3>Balance</h3><p id="balanceTotal">Rs 0</p></div>
+  </section>
+
+  <main class="grid">
+    <div class="left">
+      <section class="panel">
+        <h2>Add Entry</h2>
+        <input type="text" id="desc" maxlength="40" placeholder="What was it for?">
+        <input type="number" id="amount" min="0" placeholder="Amount (Rs)">
+        <select id="type">
+          <option value="expense">Expense</option>
+          <option value="income">Income</option>
+        </select>
+        <select id="category">
+          <option>Food</option>
+          <option>Transport</option>
+          <option>Study</option>
+          <option>Fun</option>
+          <option>Other</option>
+        </select>
+        <button id="addButton">Add Entry</button>
+      </section>
+    </div>
+
+    <div class="right">
+      <section class="panel">
+        <h2>Entries</h2>
+        <ul id="entryList"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
